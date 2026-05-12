@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="664fc244-38bb-4b3a-88ba-ed4405eb5aaf">
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="664fc244-38bb-4b3a-88ba-ed4405eb5aaf">
   <producedTypes>
     <objectType typeId="7b98a28b-401a-42ab-81aa-4c10010f53b8" valueTypeId="c1ed4f77-30b0-4b33-b057-f38c3728f4b6"/>
     <refType typeId="8689e858-78d0-4f71-b619-aa9bc33a94f8" valueTypeId="135524e1-e4df-4f54-8399-af8f1acfbe6e"/>
@@ -26,4 +26,22 @@
   <defaultPresentation>AsDescription</defaultPresentation>
   <editType>InDialog</editType>
   <choiceMode>BothWays</choiceMode>
+  <attributes uuid="f23c40fd-b449-40b3-9441-1430495e3156">
+    <name>Реквизит2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Реквизит2</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>10</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
 </mdclass:Catalog>
