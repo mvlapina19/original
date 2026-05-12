@@ -64,12 +64,13 @@
   <commandGroups>CommandGroup.Регистры</commandGroups>
   <commandGroups>CommandGroup.Прочее</commandGroups>
   <catalogs>Catalog.Валюты</catalogs>
-  <catalogs>Catalog.Номенклатура</catalogs>
+  <catalogs>Catalog.ГрафикРаботы</catalogs>
   <catalogs>Catalog.Контрагенты</catalogs>
-  <catalogs>Catalog.ФизическиеЛица</catalogs>
+  <catalogs>Catalog.Номенклатура</catalogs>
   <catalogs>Catalog.Подразделения</catalogs>
   <catalogs>Catalog.Склад</catalogs>
-  <catalogs>Catalog.ГрафикРаботы</catalogs>
+  <catalogs>Catalog.Справочник1</catalogs>
+  <catalogs>Catalog.ФизическиеЛица</catalogs>
   <documents>Document.ПриходнаяНакладная</documents>
   <documents>Document.РасходнаяНакладная</documents>
   <documents>Document.НачислениеЗарплаты</documents>
