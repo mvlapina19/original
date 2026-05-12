@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d556e0c2-41f0-48ef-a538-34c28096058b">
+  <producedTypes>
+    <selectionType typeId="e67015c2-141f-472f-b379-848e39ff85a3" valueTypeId="c43744eb-0008-4632-a5f1-c6f67ddbe573"/>
+    <listType typeId="913cfa9c-98a9-4397-87ff-5788334237a4" valueTypeId="d8373435-7684-4a76-a9d8-7c868605bf24"/>
+    <managerType typeId="ee0e3cd2-ee12-4782-b9ab-78abf26f522f" valueTypeId="34ee8ce8-c3ed-4fb1-9d7a-23250a6720a9"/>
+    <recordSetType typeId="479f4868-3c63-4c3a-9518-38d649e9c444" valueTypeId="370ec6bb-5429-44e5-988c-9e8920e951ab"/>
+    <recordKeyType typeId="36a857c4-799f-413c-9a68-1dc111bbe0b8" valueTypeId="f689694b-ce33-486e-90f8-c7ce1182760f"/>
+    <recordType typeId="c84e93b3-284f-4665-b71b-bde4380bd97f" valueTypeId="62cad95c-678c-4449-95c5-4e819400c3c6"/>
+    <recordManagerType typeId="c018a87e-5e03-45fd-b512-f0314ea55b14" valueTypeId="8f4ad558-1c29-4724-875f-0a39862b309a"/>
+  </producedTypes>
+  <name>УчетнаяПолитика</name>
+  <synonym>
+    <key>ru</key>
+    <value>Учетная политика</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <informationRegisterPeriodicity>Year</informationRegisterPeriodicity>
+  <mainFilterOnPeriod>true</mainFilterOnPeriod>
+  <resources uuid="a42bd0e5-695c-41c0-8ee8-8fbff2bb3680">
+    <name>МетодСписания</name>
+    <synonym>
+      <key>ru</key>
+      <value>Метод списания</value>
+    </synonym>
+    <type>
+      <types>EnumRef.УчетнаяПолитика</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+</mdclass:InformationRegister>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b5f4255e-588e-4c20-b4ce-558507576741">
+  <producedTypes>
+    <objectType typeId="82f2530f-89b9-4754-8af6-da0dd55d0f80" valueTypeId="96a403df-b1d4-4390-a6c4-56097cb71233"/>
+    <refType typeId="8ebb867f-114b-4b9b-81b6-8b5f27bc19c2" valueTypeId="c3bb3610-ce53-4d55-84b2-a942727e2605"/>
+    <selectionType typeId="a6445c53-9b12-4476-b820-71303e8ba4f5" valueTypeId="2f6a458f-6137-49ad-a4c4-98c86f2b97db"/>
+    <listType typeId="f59bb4a2-d137-46b4-be37-308292b27d6a" valueTypeId="3a6cab5e-f6ea-4137-b157-119015a70f5c"/>
+    <managerType typeId="9836c878-46ef-43e5-a4a0-b87e0bf20e8e" valueTypeId="5264fe19-21ef-49d4-94d8-dd0a8d9b783d"/>
+  </producedTypes>
+  <name>ГрафикРаботы</name>
+  <synonym>
+    <key>ru</key>
+    <value>График работы</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ГрафикРаботы.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.ГрафикРаботы.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>

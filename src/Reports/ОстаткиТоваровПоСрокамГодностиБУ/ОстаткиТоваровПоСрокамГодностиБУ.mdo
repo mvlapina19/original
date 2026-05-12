@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0474d0eb-bc1f-47b4-9ca0-4bc4b73b499c">
+  <producedTypes>
+    <objectType typeId="14539ac7-4ba4-4ab3-96c4-bf71206ca32b" valueTypeId="a04d018f-b9bd-4395-96fa-2a959ff76d9c"/>
+    <managerType typeId="a4ed893b-a4e1-46e5-9914-2d38a6f1296b" valueTypeId="f8e7beeb-27df-4403-a048-ba2facb75f37"/>
+  </producedTypes>
+  <name>ОстаткиТоваровПоСрокамГодностиБУ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Остатки товаров по срокам годности БУ</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.ОстаткиТоваровПоСрокамГодностиБУ.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="ed7a62d6-1b08-4d0d-ba55-02ad57a3bfa7">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>
