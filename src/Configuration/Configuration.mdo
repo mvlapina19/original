@@ -51,48 +51,50 @@
     </synonym>
     <languageCode>ru</languageCode>
   </languages>
-  <subsystems>Subsystem.ОперативныйУчет</subsystems>
   <subsystems>Subsystem.БухгалтерскийУчет</subsystems>
+  <subsystems>Subsystem.ОперативныйУчет</subsystems>
   <subsystems>Subsystem.Расчеты</subsystems>
-  <commonPictures>CommonPicture.ОперативныйУчет</commonPictures>
-  <commonPictures>CommonPicture.БухгалтерскийУчет</commonPictures>
-  <commonPictures>CommonPicture.Расчеты</commonPictures>
   <commonPictures>CommonPicture.БизнесПроцессы</commonPictures>
+  <commonPictures>CommonPicture.БухгалтерскийУчет</commonPictures>
+  <commonPictures>CommonPicture.ОперативныйУчет</commonPictures>
+  <commonPictures>CommonPicture.Расчеты</commonPictures>
   <commonPictures>CommonPicture.Сервис</commonPictures>
+  <roles>Role.РольНоваяРазраб1</roles>
   <commandGroups>CommandGroup.Документы</commandGroups>
   <commandGroups>CommandGroup.Справочники</commandGroups>
   <commandGroups>CommandGroup.Регистры</commandGroups>
   <commandGroups>CommandGroup.Прочее</commandGroups>
   <catalogs>Catalog.Валюты</catalogs>
-  <catalogs>Catalog.Номенклатура</catalogs>
+  <catalogs>Catalog.ГрафикРаботы</catalogs>
   <catalogs>Catalog.Контрагенты</catalogs>
-  <catalogs>Catalog.ФизическиеЛица</catalogs>
+  <catalogs>Catalog.Номенклатура</catalogs>
   <catalogs>Catalog.Подразделения</catalogs>
   <catalogs>Catalog.Склад</catalogs>
-  <catalogs>Catalog.ГрафикРаботы</catalogs>
-  <documents>Document.ПриходнаяНакладная</documents>
-  <documents>Document.РасходнаяНакладная</documents>
+  <catalogs>Catalog.Справочник1</catalogs>
+  <catalogs>Catalog.ФизическиеЛица</catalogs>
   <documents>Document.НачислениеЗарплаты</documents>
   <documents>Document.ОперацияБУ</documents>
-  <enums>Enum.УчетнаяПолитика</enums>
+  <documents>Document.ПриходнаяНакладная</documents>
+  <documents>Document.РасходнаяНакладная</documents>
   <enums>Enum.ВидыНоменклатуры</enums>
+  <enums>Enum.УчетнаяПолитика</enums>
   <reports>Report.ОстаткиТовараНаСкладахОУ</reports>
   <reports>Report.ОстаткиТоваровПоСрокамГодностиБУ</reports>
-  <dataProcessors>DataProcessor.КонсольЗапросов</dataProcessors>
   <dataProcessors>DataProcessor.ЗаполнениеГрафика</dataProcessors>
-  <informationRegisters>InformationRegister.РегистрАдресации</informationRegisters>
-  <informationRegisters>InformationRegister.КурсыВалют</informationRegisters>
+  <dataProcessors>DataProcessor.КонсольЗапросов</dataProcessors>
   <informationRegisters>InformationRegister.ГрафикиРаботы</informationRegisters>
+  <informationRegisters>InformationRegister.КурсыВалют</informationRegisters>
+  <informationRegisters>InformationRegister.РегистрАдресации</informationRegisters>
   <informationRegisters>InformationRegister.СведенияОСотрудниках</informationRegisters>
   <informationRegisters>InformationRegister.УчетнаяПолитика</informationRegisters>
   <accumulationRegisters>AccumulationRegister.ОстаткиНоменклатуры</accumulationRegisters>
   <accumulationRegisters>AccumulationRegister.ПартииНоменклатуры</accumulationRegisters>
-  <chartsOfCharacteristicTypes>ChartOfCharacteristicTypes.СвойстваОбъектов</chartsOfCharacteristicTypes>
   <chartsOfCharacteristicTypes>ChartOfCharacteristicTypes.ВидыСубконто</chartsOfCharacteristicTypes>
+  <chartsOfCharacteristicTypes>ChartOfCharacteristicTypes.СвойстваОбъектов</chartsOfCharacteristicTypes>
   <chartsOfAccounts>ChartOfAccounts.Управленческий</chartsOfAccounts>
   <accountingRegisters>AccountingRegister.Управленческий</accountingRegisters>
-  <chartsOfCalculationTypes>ChartOfCalculationTypes.ОсновныеНачисления</chartsOfCalculationTypes>
   <chartsOfCalculationTypes>ChartOfCalculationTypes.ДополнительныеНачисления</chartsOfCalculationTypes>
+  <chartsOfCalculationTypes>ChartOfCalculationTypes.ОсновныеНачисления</chartsOfCalculationTypes>
   <chartsOfCalculationTypes>ChartOfCalculationTypes.Удержания</chartsOfCalculationTypes>
   <calculationRegisters>CalculationRegister.ОсновныеНачисления</calculationRegisters>
 </mdclass:Configuration>
